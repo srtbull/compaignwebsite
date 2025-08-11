@@ -1,0 +1,21 @@
+Internet Infrastructure
+
+I was so excited to see that city council was going to be discussing Grande Prairie's lack of widespread high speed fibre optic service, heading into June 30, 2025 City Council Meeting.
+I marked it on my calendar so was sure not to miss the meeting.
+Boy, was I dissapointed.  The conversation started out great.  My friend, Dylan Bressey brought forth the conversation and I was expecting a robust conversation about it.  But no, that didn't happen.  Nobody had anything to say about it at all.  And while he did make some really good points, I think Dylan missed the mark and didn't really try to hit home why this is such an important topic that needs to be taken seriously.
+I would encourage everyone to follow this link: https://pub-cityofgp.escribemeetings.com/Meeting.aspx?Id=676a13be-083d-450b-a640-8a4db49d91f5&Agenda=PostMinutes&lang=English&Item=35&Tab=attachments
+and have a look for themselves exactly how it all went down.
+
+The world we live in is getting more and more online and digital.  We have to have access to reliable and fast internet if we want to keep up with the world.  Right now we are falling behind some of closet neighbours; you might think Edmonton, but there are some smaller communities closer to Grande Prairie than that, that have access to more reliable and faster internet than we have the infrastructure for.
+The first point on Dylan's motion was "Adopting a minimum service level objective of 100 Mbps download and 20 Mbps upload", if we're not even keeping to those standards in this day and age, we're actually further behind that I thought.
+Not so long ago, in cities like Edmonton, you could get fibre optic service that was 300mbps download AND upload.  And we're not even close to 1/3 of that.  Now, in places like Edmonton, the standard is 'gigabit' service download and upload.  That is literally 10x was Mr. Bressey is putting forth as the industy standard of services for Grande Prairie.
+This is not remotely acceptable to me.  I won't stand for it.
+When we have projects like the Wonder Valley Data Center just around the corner from us, and we're only aiming for 100mbps download and 20mbps upload, we are just letting the best of the internet pass us by.
+
+Now I understand the city of Grande Prairie is not in the business of providing internet for the city, however there must be a valid reason why the one major provider we do have access to isn't interested in putting the infrastructure in place to provide our citizens with better internet, and of course make the money for those companies at the same time.  After all, fibre internet comes at a premium.  Why isn't our money good enough?
+
+Now I've spoken to some pretty high level people at ***company redacted*** over the years, 10 years to be exact, and what I've found is this a classic case of hot potato.  One party blames the other party for the inadequecies.  But that's only part of the story, where are the other major players in this arena?  It seems like the other 2 telecom giants aren't even remotely interested in coming to Grande Prairie.  Or is it that they haven't been allowed to?  Blocked?  Prevented from coming here?  I don't know.
+
+All of this to say, I want to dive in and find out what happened, why it happened, and what a city councilor can do to remedy these issues.  Maybe relationship was broken at some point in time and nobody has picked up the phone to find out what needs to be done to move passed it?
+
+What are you thoughts?  Send me an email at rob4gpcouncil@gmail.com and let me know how important reliable and fast internet is to you, your family and even your business.

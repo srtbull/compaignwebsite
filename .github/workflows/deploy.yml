@@ -1,4 +1,4 @@
-name: Deploy to Hetzner
+name: Deploy to Hetzner via SFTP
 
 on:
   push:
@@ -32,21 +32,19 @@ jobs:
           echo "No build step needed"
         fi
         
-    - name: Deploy to Hetzner
-      uses: appleboy/ssh-action@v1.0.3
+    - name: Deploy to Hetzner via SFTP
+      uses: SamKirkland/FTP-Deploy-Action@v4.3.4
       with:
-        host: ${{ secrets.HETZNER_HOST }}
+        server: ${{ secrets.HETZNER_HOST }}
         username: ${{ secrets.HETZNER_USERNAME }}
-        key: ${{ secrets.HETZNER_SSH_KEY }}
-        port: ${{ secrets.HETZNER_PORT }}
-        script: |
-          cd /var/www/html
-          git pull origin main
-          if [ -f package.json ]; then
-            npm ci --production
-          fi
-          if [ -f composer.json ]; then
-            composer install --no-dev --optimize-autoloader
-          fi
-          sudo systemctl reload nginx
-          echo "Deployment completed successfully"
+        password: ${{ secrets.HETZNER_PASSWORD }}
+        server-dir: /var/www/html/
+        exclude: |
+          **/.git*
+          **/.git*/**
+          **/node_modules/**
+          **/.github/**
+          **/README.md
+          **/DEPLOYMENT_SETUP.md
+          **/deploy.sh
+        dangerous-clean-slate: false

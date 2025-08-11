@@ -1,0 +1,52 @@
+name: Deploy to Hetzner
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '18'
+        
+    - name: Install dependencies (if any)
+      run: |
+        if [ -f package.json ]; then
+          npm ci
+        fi
+        
+    - name: Build project (if needed)
+      run: |
+        if [ -f package.json ] && npm run build; then
+          echo "Build completed"
+        else
+          echo "No build step needed"
+        fi
+        
+    - name: Deploy to Hetzner
+      uses: appleboy/ssh-action@v1.0.3
+      with:
+        host: ${{ secrets.HETZNER_HOST }}
+        username: ${{ secrets.HETZNER_USERNAME }}
+        key: ${{ secrets.HETZNER_SSH_KEY }}
+        port: ${{ secrets.HETZNER_PORT }}
+        script: |
+          cd /var/www/html
+          git pull origin main
+          if [ -f package.json ]; then
+            npm ci --production
+          fi
+          if [ -f composer.json ]; then
+            composer install --no-dev --optimize-autoloader
+          fi
+          sudo systemctl reload nginx
+          echo "Deployment completed successfully"
